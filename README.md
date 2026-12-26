@@ -29,10 +29,11 @@ My other clients are the companies below.
 
 ## Work
 
-- **Staksa · High-level design** · I mapped the architecture of the event data platform from its real code and designed a new one, with diagrams the team can build from.
-- **Staksa · Event data platform** · A Python and PostgreSQL pipeline that collects public event listings from 13 regional sites. The first full run stored 288,599 events in under 7 minutes. It keeps a change history, runs weekly on AWS, and has a web page for searching and filtering events.
+- **Staksa · High-level design** · Staksa is a fully automated ticket selling system. I mapped its event data platform from the real code and designed a new one, with diagrams the team can build from.
+- **Staksa · Event data platform** · A Python and PostgreSQL pipeline for the event data. The first full run stored 288,599 events in under 7 minutes. It keeps a change history, runs weekly on AWS, and has a web page for searching and filtering events.
 - **Staksa · Seating map tool** · A read-only JavaScript browser tool that helps the team find groups of seats together on venue maps, with versioned releases and automated tests.
-- **MediaStarboard · CI/CD and cloud** · Automated checks and beta deployments with GitHub Actions, Terraform and AWS. I also worked on organization-level access rules, ad approvals, a server-side audit log and report calculations.
+- **MediaStarboard · Marketing system** · A system for a company’s marketing department: campaigns, ads, approvals and results such as ROAS, the money earned for every dollar spent on ads. I made the report numbers correct.
+- **MediaStarboard · CI/CD and cloud** · Automated checks and beta deployments with GitHub Actions, Terraform and AWS. I also worked on organization-level access rules, ad approvals and a server-side audit log.
 
 ## Open source
 
@@ -61,6 +62,8 @@ My other clients are the companies below.
 - **AI** · I use Claude, ChatGPT and Gemini the efficient way: the right tool for each task, clear instructions, and my own review and testing before anything ships.
 
 **Education:** I studied Computer Science and Engineering at BRAC University and worked as a legal assistant at the same time, so I can handle legal documents as well.
+
+**Clubs:** Founder and chairman of Rohan Sporting Club, office secretary of Shikder Development Society. At BRAC University I was part of Youth Leadership.
 
 **Outside work:** long roads through Bangladesh, the sea, pigeons, cats, hamsters and cows, and a balanced diet that took me from 125 to 90 kg.
 
